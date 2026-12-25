@@ -1,3 +1,5 @@
+plotly
+jupyterlab
 requests
 pandas
 geopy
